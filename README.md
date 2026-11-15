@@ -5,13 +5,12 @@
 [![CI](https://github.com/moonetix/telegram-mini-app-offerwall/actions/workflows/ci.yml/badge.svg)](https://github.com/moonetix/telegram-mini-app-offerwall/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![Docs](https://img.shields.io/badge/docs-docs.moonetix.com-004ABB)](https://docs.moonetix.com/offerwall-link)
-[![Get keys](https://img.shields.io/badge/get%20keys-moonetix.com-004ABB)](https://moonetix.com/register?from=github-telegram-mini-app-offerwall)
 [![Node 22](https://img.shields.io/badge/node-22-339933)](https://moonetix.com/academy/integrations/make-a-telegram-mini-app)
 [![Zero dependencies](https://img.shields.io/badge/dependencies-zero-brightgreen)](https://moonetix.com/industries/telegram)
 
 A small Node.js server for a Telegram Mini App with the [Moonetix](https://moonetix.com) offerwall. It validates Telegram's `initData`, signs the offerwall link on the server, opens it with `Telegram.WebApp.openLink`, and credits coins from Moonetix postbacks. Moonetix is an affiliate network: your users earn your own currency by completing offers, and you earn per completed offer.
 
-> **Get your App ID and keys: sign up free at https://moonetix.com/register?from=github-telegram-mini-app-offerwall**
+> To run it you need your Moonetix App ID and keys: see [Get started](#get-started).
 
 ## What it gets right
 
@@ -172,7 +171,7 @@ npx github:moonetix/postback-tester --preset moonetix \
 
 ## Get started
 
-**Get your App ID and keys: sign up free at https://moonetix.com/register?from=github-telegram-mini-app-offerwall**
+Get your App ID and keys: sign up free at https://moonetix.com/register?from=github-telegram-mini-app-offerwall
 
 Every publisher application is reviewed by hand. Once you are approved, add your Mini App as an app, set your coin name and rate, and paste the keys into `.env`.
 
