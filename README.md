@@ -53,7 +53,7 @@ npm run set-webhook       # once: webhook, /earn command, menu button
 Then in the Moonetix dashboard:
 
 1. Open Offerwalls, your offerwall, Integration, and copy the App ID and link hash salt into `.env`.
-2. On the Postback page, copy the postback secret key into `.env` and save this postback URL:
+2. In the Postback section of your offerwall, copy the postback secret key into `.env` and save this postback URL:
 
 ```
 https://YOUR_HOST/moonetix/postback?user={user_id}&tx={transaction_id}&event={event_id}&status={status}&reward={reward}&payout={payout}&offer={offer_name}&hash={hash}
@@ -67,7 +67,7 @@ Put the server behind https (a reverse proxy or your host's TLS). Telegram only 
 | `TELEGRAM_WEBHOOK_SECRET` | yes | none | 1 to 256 characters from `A-Z a-z 0-9 _ -`. Telegram sends it back in every webhook call. |
 | `MOONETIX_APP_ID` | yes | none | App ID from the Integration section. |
 | `MOONETIX_LINK_SALT` | yes | none | Link hash salt from the Integration section. |
-| `MOONETIX_POSTBACK_KEY` | yes | none | Postback secret key from the Postback page. |
+| `MOONETIX_POSTBACK_KEY` | yes | none | Postback secret key from the Postback section of your offerwall. |
 | `PUBLIC_URL` | for `set-webhook` | none | Public https address of this server. Also used for the Open the app button. |
 | `PORT` | no | `3000` | HTTP port. |
 | `DATABASE_PATH` | no | `./data.sqlite` | SQLite file. |
@@ -145,7 +145,7 @@ npx github:moonetix/postback-tester --preset moonetix \
 1. Open the Mini App from a test Telegram account. Your account gets ID 1 on a fresh database.
 2. In the dashboard, open Offerwalls, your offerwall, Integration. Under Integration status, use Check a link and compare Test a link for user ID `1` with the link your server returns.
 3. Click Send a test postback with user ID `1` and status 1. This server credits test postbacks for real account IDs, so the balance in the Mini App goes up once. A retry of the same transaction changes nothing.
-4. A status 2 test gets a new `test_` transaction ID that was never credited, so the server answers 200 and changes nothing. The Postback page has the same test sender.
+4. A status 2 test gets a new `test_` transaction ID that was never credited, so the server answers 200 and changes nothing. The Postback section has the same test sender.
 5. Open the offerwall from a normal home or mobile connection. VPNs, proxies, Tor and data center networks see a block page.
 6. Before launch, remove the test rewards from your test account.
 
